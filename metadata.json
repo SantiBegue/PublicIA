@@ -1,0 +1,5 @@
+{
+  "name": "Analizador de Licitaciones Públicas",
+  "description": "Una interfaz intuitiva para buscar, consultar y analizar licitaciones de la Plataforma de Contratación del Sector Público de España, utilizando IA para extraer información clave de los pliegos.",
+  "requestFramePermissions": []
+}
